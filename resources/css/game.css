@@ -1,0 +1,12 @@
+/* slot.css */
+.highlight {
+    border: 3px solid #facc15;
+    box-shadow: 0 0 10px 4px #fde68a;
+    border-radius: 8px;
+}
+
+.highlight-red {
+    border: 3px solid #ef4444;
+    box-shadow: 0 0 10px 4px #fecaca;
+    border-radius: 8px;
+}
